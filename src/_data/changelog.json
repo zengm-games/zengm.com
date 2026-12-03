@@ -1,5 +1,18 @@
 [
 	{
+		"version": "2026.12.03.0630",
+		"text": "Jersey Numbers setting to let you control how they are generated, and better defaults especially for football.",
+		"links": [
+			"/blog/2026/12/jersey-numbers-setting/",
+			"https://www.reddit.com/r/BasketballGM/comments/1ybx06q/version_202612030630_jersey_numbers_setting_to/",
+			"https://www.reddit.com/r/Football_GM/comments/1ybx1wn/version_202612030630_jersey_numbers_setting_to/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
 		"version": "2026.11.23.1317",
 		"text": "Career totals on player profile pages include separate rows for each team.",
 		"links": [
