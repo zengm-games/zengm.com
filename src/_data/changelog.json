@@ -1,5 +1,39 @@
 [
 	{
+		"version": "2026.12.06.0682",
+		"text": "New season options on the Player Ratings page (All Seasons, Peak Season) and Team Stats page (All Seasons), similar to the existing All Seasons option on Player Stats.",
+		"links": [
+			"https://www.reddit.com/r/BasketballGM/comments/1yedxmz/version_202612060682_new_season_options_on_the/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
+		"version": "2026.12.06.0682",
+		"text": "The Free Agents table shows the previous team a player played for.",
+		"links": [
+			"https://www.reddit.com/r/BasketballGM/comments/1yedxmz/version_202612060682_new_season_options_on_the/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
+		"version": "2026.12.04.1352",
+		"text": "Various small table UI improvements.",
+		"links": [
+			"https://www.youtube.com/watch?v=FvlLbIg5mLM",
+			"https://www.reddit.com/r/BasketballGM/comments/1yd7m27/version_202612041352_various_small_table_ui/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
 		"version": "2026.12.03.0630",
 		"text": "Jersey Numbers setting to let you control how they are generated, and better defaults especially for football.",
 		"links": [
