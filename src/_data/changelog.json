@@ -1,5 +1,35 @@
 [
 	{
+		"version": "2026.12.09.0580",
+		"text": "Ghost runner setting, enabled by default in the 10th inning for regular season games.",
+		"links": [
+			"https://www.reddit.com/r/ZenGMBaseball/comments/1ygroe5/version_202612090580_ghost_runner_setting_enabled/"
+		],
+		"baseball": true
+	},
+	{
+		"version": "2026.12.09.0580",
+		"text": "\"Draft player\" button on player profile pages of draft prospects during the draft.",
+		"links": [
+			"https://www.reddit.com/r/BasketballGM/comments/1ygrod6/version_202612090580_god_mode_buttons_to/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
+		"version": "",
+		"text": "God Mode buttons to reroll/clear progs for an individual player (on player profile page) or a whole team or the entire league (on the Danger Zone page).",
+		"links": [
+			"https://www.reddit.com/r/BasketballGM/comments/1ygrod6/version_202612090580_god_mode_buttons_to/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
 		"version": "2026.12.06.0682",
 		"text": "New season options on the Player Ratings page (All Seasons, Peak Season) and Team Stats page (All Seasons), similar to the existing All Seasons option on Player Stats.",
 		"links": [
