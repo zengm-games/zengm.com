@@ -1,5 +1,38 @@
 [
 	{
+		"version": "2026.12.15.1372",
+		"text": "AI teams actively try to trade away a QB if they wind up with 2 good QBs.",
+		"links": [
+			"/blog/2026/12/two-good-quarterbacks/",
+			"https://www.reddit.com/r/Football_GM/comments/1ym020o/version_202612151372_ai_teams_actively_try_to/"
+		],
+		"football": true
+	},
+	{
+		"version": "2026.12.15.1372",
+		"text": "Better handling of garbage time.",
+		"links": [
+			"/blog/2026/12/garbage-time/",
+			"https://www.reddit.com/r/BasketballGM/comments/1ym01f3/version_202612151372_garbage_time_improvements/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
+		"version": "2026.12.13.0677",
+		"text": "New roster composition menu in the navbar at the top, available from any page.",
+		"links": [
+			"https://www.youtube.com/watch?v=GhE5gHgxJoo",
+			"https://old.reddit.com/r/BasketballGM/comments/1yjymgp/version_202612130677_new_roster_composition_menu/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
 		"version": "2026.12.09.0580",
 		"text": "Ghost runner setting, enabled by default in the 10th inning for regular season games.",
 		"links": [
