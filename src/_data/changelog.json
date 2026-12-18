@@ -1,5 +1,26 @@
 [
 	{
+		"version": "2026.12.17.1318",
+		"text": "\"Start Today\" for BBGM real players leagues.",
+		"links": [
+			"/blog/2026/12/start-today/",
+			"https://www.reddit.com/r/BasketballGM/comments/1ynkz7h/version_202612171318_start_today_for_bbgm_real/"
+		],
+		"basketball": true,
+		"big": true
+	},
+	{
+		"version": "2026.12.17.0817",
+		"text": "Option to disable garbage time substitutions.",
+		"links": [
+			"https://www.reddit.com/r/BasketballGM/comments/1yna3kd/version_202612170817_since_some_people_really/"
+		],
+		"baseball": true,
+		"basketball": true,
+		"football": true,
+		"hockey": true
+	},
+	{
 		"version": "2026.12.15.1372",
 		"text": "AI teams actively try to trade away a QB if they wind up with 2 good QBs.",
 		"links": [
