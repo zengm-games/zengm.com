@@ -42,7 +42,7 @@ module.exports = class {
 	>. For team info, go to Tools > Edit Team Info (only available after enabling
 	God Mode).
 </p>
-<h2>Editing League Files</h2>
+<h2>Editing league files</h2>
 <p>
 	League Files are text files in
 	<a href="https://en.wikipedia.org/wiki/JSON">JSON</a> format. You can
@@ -146,7 +146,7 @@ module.exports = class {
 		large, so it often makes sense to leave it off.
 	</li>
 </ul>
-<h2>Debugging League Files</h2>
+<h2>Debugging league files</h2>
 <p>
 	Debugging can be tricky. Ultimately, the only way to be sure is to try it out.
 	However there is
@@ -157,6 +157,8 @@ module.exports = class {
 	<a href="/${sport}/manual/customization/json-schema/"
 		>Here is some documentation on how to use it.</a
 	>
-</p>`;
+</p>
+<h2>Sharing league files</h2>
+<p>If you want to share your league file with others, <a href="/${sport}/manual/customization/sharing-league-files/">this explains how best to do it</a>.`;
 	}
 };
